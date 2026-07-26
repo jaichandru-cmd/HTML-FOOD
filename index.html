@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Paradise</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#ff6b35,#ff9800);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:45px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#222;
+}
+
+/* Search */
+
+.search{
+    text-align:center;
+    margin:30px;
+}
+
+.search input{
+    width:320px;
+    padding:12px;
+    border-radius:30px;
+    border:2px solid orange;
+    outline:none;
+}
+
+/* Cards */
+
+.container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-bottom:50px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin-top:15px;
+    color:#ff6b35;
+}
+
+.card p{
+    padding:10px;
+    color:#555;
+}
+
+.price{
+    font-size:22px;
+    color:#222;
+    font-weight:bold;
+}
+
+button{
+    margin:15px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff6b35;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#222;
+}
+
+/* Footer */
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>🍽 ORU PLATE</h1>
+
+<p>Fresh • Tasty • Delicious</p>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Menu</a>
+<a href="#">Offers</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<div class="search">
+<input type="text" placeholder="Search your favourite food...">
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="images/biryani.jpeg">
+<h2>Chicken Biryani</h2>
+<p>Hyderabadi spicy biryani with raita.</p>
+<div class="price">$10</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/dosa.jpeg">
+<h2>Masala Dosa</h2>
+<p>Crispy dosa with potato masala.</p>
+<div class="price">$5</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/burger.webp">
+<h2>Cheese Burger</h2>
+<p>Loaded with cheese and grilled patty.</p>
+<div class="price">$8</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/pizza.jpeg">
+<h2>Veg Pizza</h2>
+<p>Cheesy pizza topped with vegetables.</p>
+<div class="price">$12</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/pasta.jpeg">
+<h2>White Sauce Pasta</h2>
+<p>Creamy Italian pasta with herbs.</p>
+<div class="price">$9</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/friedrice.webp">
+<h2>Fried Rice</h2>
+<p>Mixed vegetables with aromatic rice.</p>
+<div class="price">$7</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/noodles.jpeg">
+<h2>Hakka Noodles</h2>
+<p>Spicy stir-fried noodles.</p>
+<div class="price">$8</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="images/icecream.jpeg">
+<h2>Ice Cream</h2>
+<p>Vanilla, Chocolate & Strawberry.</p>
+<div class="price">$4</div>
+<button>Order Now</button>
+</div>
+
+</div>
+
+<footer>
+
+<h3>Oru Plate Restaurant</h3>
+
+<p>📍 Chennai | 📞 +91 9876543210</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
